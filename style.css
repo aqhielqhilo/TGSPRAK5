@@ -1,0 +1,38 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+.container {
+    width: 600px;
+    margin: auto;
+    border: 1px solid #ddd;
+}
+
+header, footer {
+    background: #eaeaea;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.content {
+    padding: 20px;
+    min-height: 250px;
+}
+
+nav {
+    background: #ddd;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    text-decoration: none;
+}
+
+.error {
+    background: #ffdddd;
+    color: red;
+    padding: 8px;
+}
